@@ -7,7 +7,7 @@ This bundle is the main entry point to build the JEDI executables which are requ
 Integrated JEDI Code and Configuration (public)
 - JEDI-SKYLAB bundle v1.0
 JEDI applications are organized into high-level bundles that conveniently gather together all the required git repositories. 
-- FV3-JEDI v1.2
+- [FV3-JEDI 1.2](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/inside/jedi-components/fv3-jedi/index.html)
 Interface between the generic components of the JEDI system and the fv3 atmospheric model, NOAH land surface model, and GFS aerosols. 
  -SOCA v1.1
 Sea-ice, Ocean, and Coupled Assimilation (SOCA) is the interface between the marine components to Skylab
