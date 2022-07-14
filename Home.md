@@ -3,3 +3,23 @@
 JCSDA SkyLab 1.0 is a roll-up release that provides the first integrated Earth System Data Assimilation capability via a unified end-to-end ecosystem including a single code build, workflow, data store, and diagnostics dashboard. 
 
 This bundle is the main entry point to build the JEDI executables which are required by the SkyLab applications. 
+
+Integrated JEDI Code and Configuration (public)
+- JEDI-SKYLAB bundle v1.0
+JEDI applications are organized into high-level bundles that conveniently gather together all the required git repositories. 
+- FV3-JEDI v1.2
+Interface between the generic components of the JEDI system and the fv3 atmospheric model, NOAH land surface model, and GFS aerosols. 
+ -SOCA v1.1
+Sea-ice, Ocean, and Coupled Assimilation (SOCA) is the interface between the marine components to Skylab
+- CRTM v2.3
+The Community Radiative Transfer Model (CRTM) is used for satellite radiance observation in Skylab 
+- UFO v1.3
+Unified Forward Operator (UFO) is used to relate the environmental observations to the model state for Skylab
+- IODA v2.2
+Interface for Observation Data Access, with improved I/O performance for Skylab
+- OOPS v1.3
+Generic data assimilation applications, including 3D-Var, that are used with all components of Skylab.
+- SABER v1.3
+Background error covariances used in the Skylab data assimilation applications.
+ -VADER v1.0
+Generic variable changes used in the interface to the atmospheric model.
