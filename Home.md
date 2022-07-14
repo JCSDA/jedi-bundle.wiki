@@ -5,7 +5,7 @@ JCSDA SkyLab 1.0 is a roll-up release that provides the first integrated Earth S
 This bundle is the main entry point to build the JEDI executables which are required by the SkyLab applications. 
 
 Integrated JEDI Code and Configuration (public)
-- JEDI-SKYLAB bundle v1.0
+- [JEDI-SKYLAB bundle v1.0](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.4.0/using/building_and_running/building_jedi.html#step-1-clone-the-desired-jedi-bundle)
 JEDI applications are organized into high-level bundles that conveniently gather together all the required git repositories. 
 - [FV3-JEDI 1.2](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/inside/jedi-components/fv3-jedi/index.html)
 Interface between the generic components of the JEDI system and the fv3 atmospheric model, NOAH land surface model, and GFS aerosols. 
