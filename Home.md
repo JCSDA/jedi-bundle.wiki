@@ -9,17 +9,17 @@ Integrated JEDI Code and Configuration (public)
 JEDI applications are organized into high-level bundles that conveniently gather together all the required git repositories. 
 - [FV3-JEDI 1.2](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/inside/jedi-components/fv3-jedi/index.html)
 Interface between the generic components of the JEDI system and the fv3 atmospheric model, NOAH land surface model, and GFS aerosols. 
- -SOCA v1.1
+- [SOCA v1.1](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.4.0/inside/jedi-components/soca/index.html?highlight=soca)
 Sea-ice, Ocean, and Coupled Assimilation (SOCA) is the interface between the marine components to Skylab
-- CRTM v2.3
+- [CRTM v2.3](https://github.com/JCSDA/crtm/wiki)
 The Community Radiative Transfer Model (CRTM) is used for satellite radiance observation in Skylab 
-- UFO v1.3
+- [UFO v1.3](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/inside/jedi-components/ufo/index.html)
 Unified Forward Operator (UFO) is used to relate the environmental observations to the model state for Skylab
-- IODA v2.2
+- [IODA v2.2](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/inside/jedi-components/ioda/index.html)
 Interface for Observation Data Access, with improved I/O performance for Skylab
-- OOPS v1.3
+- [OOPS v1.3](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/inside/jedi-components/oops/index.html)
 Generic data assimilation applications, including 3D-Var, that are used with all components of Skylab.
-- SABER v1.3
+- [SABER v1.3](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/inside/jedi-components/saber/index.html)
 Background error covariances used in the Skylab data assimilation applications.
- -VADER v1.0
+- [VADER v1.0](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/inside/jedi-components/vader/index.html)
 Generic variable changes used in the interface to the atmospheric model.
