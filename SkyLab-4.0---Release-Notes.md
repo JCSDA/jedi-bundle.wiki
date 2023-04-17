@@ -6,21 +6,21 @@ This bundle is the main entry point to build the JEDI executables which are requ
 
 Integrated JEDI Code and Configuration (public)
 
-*[JEDI-SKYLAB bundle v4.0](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/using/building_and_running/building_jedi.html#step-1-clone-the-desired-jedi-bundle)
+* [JEDI-SKYLAB bundle v4.0](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/using/building_and_running/building_jedi.html#step-1-clone-the-desired-jedi-bundle)
 JEDI applications are organized into high-level bundles that conveniently gather together all the required git repositories. 
-*[FV3-JEDI v1.5 ](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/fv3-jedi/index.html)
+* [FV3-JEDI v1.5 ](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/fv3-jedi/index.html)
 Interface between the generic components of the JEDI system and the fv3 atmospheric model, NOAH land surface model, and GFS aerosols, GEOS-CF, GCHP (GEOS-Chem) 
-*[SOCA v1.4](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/soca/index.html?highlight=soca)
+* [SOCA v1.4](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/soca/index.html?highlight=soca)
 Sea-ice, Ocean, and Coupled Assimilation (SOCA) is the interface between the marine components to Skylab
-*[CRTM v2.4](https://github.com/JCSDA/crtm/wiki)
+* [CRTM v2.4](https://github.com/JCSDA/crtm/wiki)
 The Community Radiative Transfer Model (CRTM) is used for satellite radiance observation in Skylab 
-*[UFO v1.6](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/ufo/index.html)
+* [UFO v1.6](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/ufo/index.html)
 Unified Forward Operator (UFO) is used to relate the environmental observations to the model state for Skylab
-*[IODA v2.5](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/ioda/index.html)
+* [IODA v2.5](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/ioda/index.html)
 Interface for Observation Data Access, with improved I/O performance for Skylab
-*[OOPS v1.6](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/oops/index.html)
+* [OOPS v1.6](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/oops/index.html)
 Generic data assimilation applications that are used with all components of Skylab.
-*[SABER v1.6](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/saber/index.html)
+* [SABER v1.6](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/saber/index.html)
 Background error covariances used in the Skylab data assimilation applications.
-*[VADER v1.3](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/vader/index.html)
+* [VADER v1.3](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/vader/index.html)
 Generic variable changes used in the interface to the atmospheric model.
