@@ -6,7 +6,7 @@ This bundle is the main entry point to build the JEDI executables which are requ
 
 Integrated JEDI Code and Configuration (public)
 
-* [JEDI-SKYLAB bundle v4.0](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.6.0/using/building_and_running/building_jedi.html)
+* [JEDI-SKYLAB bundle v4.0](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/using/building_and_running/building_jedi.html)
 JEDI applications are organized into high-level bundles that conveniently gather together all the required git repositories. 
 * [FV3-JEDI v1.5 ](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.6.0/inside/jedi-components/fv3-jedi/index.html)
 Interface between the generic components of the JEDI system and the fv3 atmospheric model, NOAH land surface model, and GFS aerosols, GEOS-CF, GCHP (GEOS-Chem) 
