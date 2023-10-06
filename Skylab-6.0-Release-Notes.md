@@ -16,11 +16,11 @@ Sea-ice, Ocean, and Coupled Assimilation (SOCA) is the interface between the mar
 The Community Radiative Transfer Model (CRTM) is used for satellite radiance observation in Skylab. 
 * [UFO v1.8](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/inside/jedi-components/ufo/index.html)
 Unified Forward Operator (UFO) is used to relate the environmental observations to the model state for Skylab
-* IODA v2.7
+* [IODA v2.7](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/inside/jedi-components/ioda/index.html)
 Interface for Observation Data Access, with improved I/O performance for Skylab
-* OOPS v1.8
+* [OOPS v1.8](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/inside/jedi-components/oops/index.html)
 Generic data assimilation applications that are used with all components of Skylab, including 4DEnVar with option for parallel decomposition in time.
-* SABER v1.8
+* [SABER v1.8](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/inside/jedi-components/saber/index.html)
 Background error covariances used in the Skylab data assimilation applications.
-* VADER v1.5
+* [VADER v1.5](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/inside/jedi-components/vader/index.html)
 Generic variable changes used in the interface to the atmospheric and ocean models.
