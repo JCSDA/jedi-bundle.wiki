@@ -8,13 +8,13 @@ Integrated JEDI Code and Configuration (public)
 
 * [JEDI-SKYLAB bundle v6.0](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/using/building_and_running/building_jedi.html)
 JEDI applications are organized into high-level bundles that conveniently gather together all the required git repositories. 
-* FV3-JEDI v1.7 
+* [FV3-JEDI v1.7](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/fv3-jedi/index.html)
 Interface between the generic components of the JEDI system and the fv3 atmospheric model, NOAH land surface model, and GFS aerosols, GEOS-CF, GCHP (GEOS-Chem) 
-* SOCA v1.6
+* [SOCA v1.6](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/inside/jedi-components/soca/index.html)
 Sea-ice, Ocean, and Coupled Assimilation (SOCA) is the interface between the marine components to Skylab
-* CRTM v3.0.0-skylabv6
+* [CRTM v3.0.0-skylabv6](https://github.com/JCSDA/crtm/wiki)
 The Community Radiative Transfer Model (CRTM) is used for satellite radiance observation in Skylab. 
-* UFO v1.8
+* [UFO v1.8](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/inside/jedi-components/ufo/index.html)
 Unified Forward Operator (UFO) is used to relate the environmental observations to the model state for Skylab
 * IODA v2.7
 Interface for Observation Data Access, with improved I/O performance for Skylab
