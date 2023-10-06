@@ -8,7 +8,7 @@ Integrated JEDI Code and Configuration (public)
 
 * [JEDI-SKYLAB bundle v6.0](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/using/building_and_running/building_jedi.html)
 JEDI applications are organized into high-level bundles that conveniently gather together all the required git repositories. 
-* [FV3-JEDI v1.7](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/1.7.0/inside/jedi-components/fv3-jedi/index.html)
+* [FV3-JEDI v1.7](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/inside/jedi-components/fv3-jedi/index.html)
 Interface between the generic components of the JEDI system and the fv3 atmospheric model, NOAH land surface model, and GFS aerosols, GEOS-CF, GCHP (GEOS-Chem) 
 * [SOCA v1.6](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/6.0.0/inside/jedi-components/soca/index.html)
 Sea-ice, Ocean, and Coupled Assimilation (SOCA) is the interface between the marine components to Skylab
