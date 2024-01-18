@@ -1,5 +1,5 @@
 
-[JEDI-SKYLAB bundle v7.0](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/7.0.0/using/building_and_running/building_jedi.html)
+[JEDI-SKYLAB bundle v7.0](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/using/building_and_running/building_jedi.html)
 JEDI applications are organized into high-level bundles that conveniently gather together all the required git repositories. 
 FV3-JEDI v1.8.0 
 Interface between the generic components of the JEDI system and the fv3 atmospheric model, NOAH land surface model, and GFS aerosols, GEOS (with GOCART aerosols and CF chemistry), GCHP (GEOS-Chem) 
